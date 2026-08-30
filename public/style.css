@@ -1,0 +1,5 @@
+body { font-family: sans-serif; max-width: 700px; margin: 40px auto; }
+label { display: block; margin-bottom: 12px; }
+input, select, textarea { display: block; width: 100%; padding: 6px; }
+.error { color: red; margin: 2px 0 12px; }
+table { width: 100%; border-collapse: collapse; margin-top: 20px; }
